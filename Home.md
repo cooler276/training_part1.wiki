@@ -1,6 +1,7 @@
 # 目次
 
 ## 準備
+* [準備](https://github.com/cooler276/training_part1/wiki/%E6%BA%96%E5%82%99)
 
 ## サンプルを動かす
 
